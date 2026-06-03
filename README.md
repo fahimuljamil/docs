@@ -1,2 +1,2 @@
 owner fahimuljamil 
-quantum tacnology,Microsoft, alphabet, Google, spacex, and Internet systems.  
+quantum tacnology,Microsoft, alphabet, Google, spacex, and Internet systems.  admin fahim 
